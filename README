@@ -1,0 +1,6 @@
+#marine-dataproxy
+## nc file to zarr
+transform the nc file on the s3 bucket to zarr fie of the zarr bucket
+## build zarr index to postgis
+build zarr index to postgis from the s3 path of the zarr path
+write a complete fie when zhe mission is completed
